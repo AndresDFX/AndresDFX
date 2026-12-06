@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://andresdfx.github.io"><img src="assets/banner.svg" width="100%" alt="Andres Castaño — ingeniero de software: nube, DevOps e IA aplicada"></a>
+  <a href="https://andresdfx.github.io"><img src="assets/banner.svg" width="100%" alt="Julian Castaño — arquitecto de IA: software en la nube, DevOps e IA aplicada"></a>
 </p>
 
 <p align="center">
