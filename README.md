@@ -18,13 +18,13 @@ Ingeniero de software en Cali, Colombia. Construyo en la nube con IA aplicada, e
 
 | | Producto | Qué hace | Estado |
 |:-:|---|---|---|
-| <img src="assets/productos/maqueta.svg" width="34" alt=""> | **[Maqueta](https://maqueta-lab.pages.dev)** | Cuentas tu idea y en un minuto la ves hecha como página web. Gratis. | 🟢 En línea |
-| <img src="assets/productos/doble.png" width="34" alt=""> | **Doble** | Tu doble en WhatsApp: responde con tu estilo y la memoria de tus conversaciones, y nada sale sin tu aprobación. | 🟢 En uso |
-| <img src="assets/productos/postula.png" width="34" alt=""> | **Postula** | Del pantallazo de una vacante a tu hoja de vida ajustada y el correo de postulación listo para enviar. | 🟢 En uso |
-| <img src="assets/productos/replica.png" width="34" alt=""> | **Réplica** | La lista de precios de tu proveedor llega sola a tus clientes, con tu margen, por WhatsApp o Telegram. | 🟣 Piloto |
-| <img src="assets/productos/examlab.svg" width="34" alt=""> | **ExamLab** | Exámenes y talleres creados con IA, presentación en línea con controles antifraude, y notas y asistencia en un solo lugar. | 🟣 Piloto |
-| <img src="assets/productos/transai.png" width="34" alt=""> | **TransAI** | Copiloto para videollamadas: transcribe en tu computador y al colgar deja el resumen y los pendientes. | ⚪ Prototipo |
-| <img src="assets/productos/arrienda.svg" width="34" alt=""> | **Arrienda+** | El arriendo y los servicios públicos en un solo pago: los recibos llegan solos. | ⚪ Prototipo |
+| <img src="assets/productos/maqueta.svg" width="34" alt=""> | **[Maqueta](https://maqueta-lab.pages.dev)** | Cuentas tu idea y en un minuto la ves hecha como página web. Gratis. | 🟢&nbsp;En&nbsp;línea |
+| <img src="assets/productos/doble.png" width="34" alt=""> | **Doble** | Tu doble en WhatsApp: responde con tu estilo y la memoria de tus conversaciones, y nada sale sin tu aprobación. | 🟢&nbsp;En&nbsp;uso |
+| <img src="assets/productos/postula.png" width="34" alt=""> | **Postula** | Del pantallazo de una vacante a tu hoja de vida ajustada y el correo de postulación listo para enviar. | 🟢&nbsp;En&nbsp;uso |
+| <img src="assets/productos/replica.png" width="34" alt=""> | **Réplica** | La lista de precios de tu proveedor llega sola a tus clientes, con tu margen, por WhatsApp o Telegram. | 🟣&nbsp;Piloto |
+| <img src="assets/productos/examlab.svg" width="34" alt=""> | **ExamLab** | Exámenes y talleres creados con IA, presentación en línea con controles antifraude, y notas y asistencia en un solo lugar. | 🟣&nbsp;Piloto |
+| <img src="assets/productos/transai.png" width="34" alt=""> | **TransAI** | Copiloto para videollamadas: transcribe en tu computador y al colgar deja el resumen y los pendientes. | ⚪&nbsp;Prototipo |
+| <img src="assets/productos/arrienda.svg" width="34" alt=""> | **Arrienda+** | El arriendo y los servicios públicos en un solo pago: los recibos llegan solos. | ⚪&nbsp;Prototipo |
 
 <sub>El código de los productos es privado. Si te interesa alguno, <a href="https://andresdfx.github.io/#contacto">te lo muestro funcionando</a>.</sub>
 
